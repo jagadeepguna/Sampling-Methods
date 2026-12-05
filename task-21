@@ -1,0 +1,100 @@
+# Sampling Methods: Random, Stratified and Convenience Sampling
+
+## 1. Introduction
+
+Sampling is the process of selecting a smaller group of individuals from a larger population to collect information and perform analysis.
+
+This document explains three common sampling techniques: Random Sampling, Stratified Sampling and Convenience Sampling.
+
+## 2. Random Sampling
+
+**Definition:**
+
+Random sampling is a sampling technique where every individual in the population has an equal chance of being selected.
+
+**Example:**
+
+A college has 1,000 students. A researcher randomly selects 100 students using a random number generator to conduct a survey.
+
+**Advantages:**
+- Reduces selection bias.
+- Gives everyone an equal chance.
+- Can produce representative results.
+
+**Risks:**
+- Requires a complete population list.
+- Smaller groups may be underrepresented.
+- Can be difficult for large populations.
+
+## 3. Stratified Sampling
+
+**Definition:**
+
+Stratified sampling divides the population into different groups based on shared characteristics. Random samples are selected from each group.
+
+**Example:**
+
+A company has 500 employees across four departments.
+
+- HR: 200 employees
+- Sales: 150 employees
+- IT: 100 employees
+- Finance: 50 employees
+
+A researcher selects 100 employees proportionally from these departments.
+
+**Advantages:**
+- Ensures representation of different groups.
+- Supports group comparisons.
+- Can improve sampling precision.
+
+**Risks:**
+- Requires accurate population information.
+- Incorrect grouping may affect results.
+- Takes more time to organize.
+
+## 4. Convenience Sampling
+
+**Definition:**
+
+Convenience sampling selects participants based on their availability and accessibility.
+
+**Example:**
+
+A researcher visits a shopping mall and collects feedback from the first 30 customers who are available.
+
+**Advantages:**
+- Quick and simple.
+- Low cost.
+- Easy to conduct.
+
+**Risks:**
+- High selection bias.
+- May not represent the entire population.
+- Results may be misleading.
+
+## 5. Comparison of Sampling Methods
+
+| Factor | Random | Stratified | Convenience |
+|---|---|---|---|
+| Selection | Random selection | Group-based random selection | Available participants |
+| Cost | Medium | Medium/High | Low |
+| Bias Risk | Low | Low if properly designed | High |
+| Representation | Depends on sample size | Covers defined groups | Often limited |
+
+## 6. Conclusion
+
+Random sampling is useful when every individual should have an equal chance of selection.
+
+Stratified sampling is useful when the population contains different groups that need representation.
+
+Convenience sampling is useful when time and resources are limited, but its results should be interpreted carefully.
+
+Choosing the correct sampling technique helps improve data quality, reduce bias and support better decision-making.
+
+## 7. Key Learning
+
+- Understood three major sampling techniques.
+- Learned practical examples of each method.
+- Identified the advantages and risks.
+- Compared the methods based on cost, bias and representation.
